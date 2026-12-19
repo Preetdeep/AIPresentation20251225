@@ -77,3 +77,15 @@ Tools:
 3. Claude
 4. ChatGPT
 5. CoPilot
+
+## Files in this repository
+Each deck or PDF is one tool's output for one scenario. File names follow `<Scenario><Tool>`.
+
+| Scenario | Input document | Outputs |
+|---|---|---|
+| Simple policy memo | `test_doc_simple.pdf` | `SimpleChatGPT5.2.pptx`, `SimpleClaudeOpus4.5.pptx`, `SimpleCopilot.pdf`, `SimpleGeminiThinking3.pdf`, `SimplePerplexity.pptx` |
+| Complex, data-heavy QBR with a logo and charts | `test_doc_complex.pdf`, `BMLogo.svg`, `BM Logo Horizontal 2 Margin.png` | `ComplexClaudeOpus4.5.pptx`, `ComplexClaudeopus4.5Charts.pptx`, `ComplexCopilot1.pptx`, `ComplexCopilotLogo.pptx`, `ComplexGPT4.2Logo.pptx`, `ComplexGeminiNoLogo.pptx`, `ComplexPerplexityLogo.pptx` |
+| Branded deck to a brand guide | `Slack-Brand-Guidelines.pdf` | `BrandingChatGPTFail.pptx`, `BrandingChatGPTv2HeadingColor.pptx`, `BrandingCopilot.pdf`, `BrandingGemini3Thinking.pptx`, `BrandingPerplexity.pptx` |
+
+`AboutThis` holds the prompt used for the summary infographic.
+
